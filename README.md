@@ -28,7 +28,7 @@ This project answers all 3 questions using a public Kaggle dataset of 63K NYC li
 
 **On what drives guest behavior (guest lens):**
 
-- Instant Book has no measurable effect on ratings (p = 0.38)
+- Instant Book has no measurable effect on ratings (p = 0.27)
 - Host verification has no measurable effect on ratings (p = 0.91)
 - Price tier does affect ratings, with Very High priced listings underperforming (ANOVA p = 0.0008)
 - Review count stops meaningfully influencing occupancy after around 50 reviews
